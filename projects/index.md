@@ -8,10 +8,11 @@ title: Projects
 <p>Work I started myself.</p>
 
 <h2 class="entry">Vicaria</h2>
-<p>A local-first book and article reader I build for myself. Read a book, ask questions about a chapter, listen offline with on-device studio voices, review what you learned, and see how your books connect. Native apps for Mac, Android, and Linux; your books stay on your device.</p>
+<p>A local-first book and article reader I build for myself. Read a book, ask questions about a chapter, listen offline with on-device studio voices, review what you learned, and see how your books connect. Native apps for Mac, Android, Linux, iPad, and iPhone; your books stay on your device.</p>
 <p class="entry-links">
   <a href="https://github.com/luisfpal/vicaria/releases/latest/download/Vicaria-Mac-AppleSilicon.dmg">🍎 mac</a>
   <a href="https://github.com/luisfpal/vicaria/releases/latest/download/Vicaria-Android.apk">🤖 android</a>
+  <a href="https://github.com/luisfpal/vicaria/releases/latest/download/Vicaria-iOS.ipa">📱 ipad / iphone (.ipa)</a>
   <a href="https://github.com/luisfpal/vicaria/releases/latest/download/Vicaria-Linux.deb">🐧 linux (.deb)</a>
   <a href="https://github.com/luisfpal/vicaria/releases/latest/download/Vicaria-Linux.rpm">🎩 fedora (.rpm)</a>
   <a href="https://github.com/luisfpal/vicaria">code</a>
